@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Orange diamond background -->
+  <rect x="100" y="0" width="141.42" height="141.42" transform="rotate(45 100 100)" fill="#F78140" rx="8"/>
+
+  <!-- White geometric shape (stylized U/angular pattern) -->
+  <g transform="translate(100 100) rotate(45) translate(-50 -50)">
+    <!-- Left vertical bar -->
+    <rect x="15" y="30" width="20" height="50" fill="white" rx="2"/>
+
+    <!-- Right angled bar -->
+    <rect x="45" y="10" width="20" height="70" fill="white" rx="2" transform="rotate(30 55 45)"/>
+  </g>
+</svg>
